@@ -28,3 +28,38 @@ Agricultural Technologies Competition, High School Level. The project passed the
 | 21 Aug 2026 | Presentation-stage elimination status | — |
 
 The published report is a public copy with team and application details removed.
+
+<!-- report-preview -->
+
+## Report access
+
+[Download or open the Turkish PDF](https://raw.githubusercontent.com/Eserakboga/teknofest/main/2025-2026/raspberry-pi-leaf-disease/project-report-tr.pdf)
+
+<details>
+<summary>View the report pages on GitHub</summary>
+
+### Page 1
+
+![Report page 1](report-preview/page-1.jpg)
+
+### Page 2
+
+![Report page 2](report-preview/page-2.jpg)
+
+### Page 3
+
+![Report page 3](report-preview/page-3.jpg)
+
+### Page 4
+
+![Report page 4](report-preview/page-4.jpg)
+
+### Page 5
+
+![Report page 5](report-preview/page-5.jpg)
+
+### Page 6
+
+![Report page 6](report-preview/page-6.jpg)
+
+</details>
