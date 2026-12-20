@@ -1,3 +1,3 @@
-# 2026-2027 TEKNOFEST Projeleri
+# TEKNOFEST 2026–2027
 
-Bu eğitim yılına ait TEKNOFEST projelerinin Türkçe tanıtım dosyalarını ve paylaşılabilir proje materyallerini burada düzenleyeceğim.
+This folder will contain English project overviews and publicly shareable Turkish project reports for the 2026–2027 academic year.
